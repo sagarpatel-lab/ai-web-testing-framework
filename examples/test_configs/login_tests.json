@@ -1,0 +1,79 @@
+{
+  "id": "suite-login-001",
+  "name": "Login Flow Test Suite",
+  "url": "https://the-internet.herokuapp.com",
+  "description": "Complete login flow tests against a demo app",
+  "tests": [
+    {
+      "id": "tc-l-001",
+      "name": "Successful Login",
+      "description": "Login with correct credentials and verify redirect",
+      "priority": "high",
+      "tags": ["smoke", "functional"],
+      "steps": [
+        { "action": "navigate", "locator": "https://the-internet.herokuapp.com/login", "description": "Navigate to login page" },
+        { "action": "fill", "locator": "#username", "value": "tomsmith", "description": "Enter username" },
+        { "action": "fill", "locator": "#password", "value": "SuperSecretPassword!", "description": "Enter password" },
+        { "action": "click", "locator": "button[type='submit']", "description": "Click login button" },
+        { "action": "wait", "description": "Wait for redirect" }
+      ],
+      "assertions": [
+        { "type": "url", "expected": "secure", "description": "Redirected to secure area" },
+        { "type": "visible", "locator": ".flash.success", "description": "Success message shown" }
+      ]
+    },
+    {
+      "id": "tc-l-002",
+      "name": "Failed Login — Wrong Password",
+      "description": "Attempt login with wrong password and verify error message",
+      "priority": "high",
+      "tags": ["negative", "functional"],
+      "steps": [
+        { "action": "navigate", "locator": "https://the-internet.herokuapp.com/login", "description": "Navigate to login page" },
+        { "action": "fill", "locator": "#username", "value": "tomsmith", "description": "Enter username" },
+        { "action": "fill", "locator": "#password", "value": "wrongpassword", "description": "Enter wrong password" },
+        { "action": "click", "locator": "button[type='submit']", "description": "Click login button" },
+        { "action": "wait", "description": "Wait for error" }
+      ],
+      "assertions": [
+        { "type": "visible", "locator": ".flash.error", "description": "Error message is shown" },
+        { "type": "url", "expected": "login", "description": "Stays on login page" }
+      ]
+    },
+    {
+      "id": "tc-l-003",
+      "name": "Login Page Elements Visible",
+      "description": "All required login form elements are visible",
+      "priority": "medium",
+      "tags": ["smoke"],
+      "steps": [
+        { "action": "navigate", "locator": "https://the-internet.herokuapp.com/login", "description": "Navigate to login page" }
+      ],
+      "assertions": [
+        { "type": "visible", "locator": "#username", "description": "Username input visible" },
+        { "type": "visible", "locator": "#password", "description": "Password input visible" },
+        { "type": "visible", "locator": "button[type='submit']", "description": "Submit button visible" }
+      ]
+    },
+    {
+      "id": "tc-l-004",
+      "name": "Logout After Login",
+      "description": "Login and then logout successfully",
+      "priority": "medium",
+      "tags": ["functional"],
+      "steps": [
+        { "action": "navigate", "locator": "https://the-internet.herokuapp.com/login", "description": "Navigate to login page" },
+        { "action": "fill", "locator": "#username", "value": "tomsmith", "description": "Enter username" },
+        { "action": "fill", "locator": "#password", "value": "SuperSecretPassword!", "description": "Enter password" },
+        { "action": "click", "locator": "button[type='submit']", "description": "Click login" },
+        { "action": "wait", "description": "Wait for secure page" },
+        { "action": "click", "locator": "a[href='/logout']", "description": "Click logout" },
+        { "action": "wait", "description": "Wait for redirect to login" }
+      ],
+      "assertions": [
+        { "type": "url", "expected": "login", "description": "Redirected back to login page" },
+        { "type": "visible", "locator": ".flash.success", "description": "Logout success message shown" }
+      ]
+    }
+  ]
+}

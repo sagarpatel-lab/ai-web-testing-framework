@@ -1,0 +1,237 @@
+{
+  "run_id": "people_tasks",
+  "suite_name": "People Tasks Screen Test Suite",
+  "total": 6,
+  "passed": 5,
+  "failed": 1,
+  "skipped": 0,
+  "pass_rate": 83.33333333333334,
+  "duration_ms": 23396.93,
+  "started_at": "2026-04-08T12:03:26.924071",
+  "results": [
+    {
+      "id": "smoke_001",
+      "test_name": "My Tasks Tab Visible",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 6460.58,
+      "page_url": "https://opssite.workpulse.com/People/Tasks",
+      "error": "My Tasks tab is not visible",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-08T12:03:09.988322",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 6423.217099989415,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "assert",
+          "locator": "element",
+          "description": "Assertion failed: My Tasks tab is not visible",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "smoke_002",
+      "test_name": "Team Tasks Tab Visible",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 5530.44,
+      "page_url": "https://opssite.workpulse.com/People/Tasks",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-08T12:03:15.518851",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 5506.2181999965105,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute smoke test",
+          "passed": true,
+          "duration_ms": 23.76350000849925,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "smoke_003",
+      "test_name": "Filter Button Visible",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 2862.61,
+      "page_url": "https://opssite.workpulse.com/People/Tasks",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-08T12:03:18.381614",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2845.7680999999866,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute smoke test",
+          "passed": true,
+          "duration_ms": 16.511699999682605,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "smoke_004",
+      "test_name": "Create Task Button Visible",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 2841.93,
+      "page_url": "https://opssite.workpulse.com/People/Tasks",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-08T12:03:21.223830",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2818.9646000100765,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute smoke test",
+          "passed": true,
+          "duration_ms": 22.614899993641302,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "smoke_005",
+      "test_name": "Search Input Visible",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 2856.5,
+      "page_url": "https://opssite.workpulse.com/People/Tasks",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-08T12:03:24.080797",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2814.925200000289,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute smoke test",
+          "passed": true,
+          "duration_ms": 41.139599998132326,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "smoke_006",
+      "test_name": "Task Listing Visible",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 2842.88,
+      "page_url": "https://opssite.workpulse.com/People/Tasks",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-08T12:03:26.923869",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2833.074800000759,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute smoke test",
+          "passed": true,
+          "duration_ms": 9.163399998215027,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    }
+  ],
+  "bug_reports": [],
+  "generated_at": "2026-04-08T12:03:26.957739"
+}

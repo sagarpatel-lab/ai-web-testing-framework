@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Test Report — People Tasks Screen Test Suite</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+           background: #f0f2f5; color: #1a1a2e; }
+    .header { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+              color: white; padding: 40px; }
+    .header h1 { font-size: 28px; font-weight: 700; margin-bottom: 8px; }
+    .header p { opacity: 0.7; font-size: 14px; }
+    .summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+               gap: 16px; padding: 32px; }
+    .card { background: white; border-radius: 12px; padding: 24px; text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+    .card .value { font-size: 36px; font-weight: 800; margin-bottom: 4px; }
+    .card .label { font-size: 12px; color: #666; text-transform: uppercase; letter-spacing: 1px; }
+    .pass { color: #10b981; } .fail { color: #ef4444; }
+    .warn { color: #f59e0b; } .info { color: #3b82f6; }
+    .section { padding: 0 32px 32px; }
+    .section h2 { font-size: 18px; margin-bottom: 16px; color: #1a1a2e; }
+    table { width: 100%; border-collapse: collapse; background: white;
+            border-radius: 12px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+    th { background: #f8fafc; padding: 14px 16px; text-align: left;
+         font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: #64748b; }
+    td { padding: 14px 16px; border-top: 1px solid #f1f5f9; font-size: 14px; }
+    tr:hover td { background: #f8fafc; }
+    .badge { display: inline-block; padding: 4px 10px; border-radius: 20px;
+             font-size: 11px; font-weight: 700; letter-spacing: 0.5px; }
+    .badge-pass { background: #d1fae5; color: #065f46; }
+    .badge-fail { background: #fee2e2; color: #991b1b; }
+    .error-msg { color: #ef4444; font-size: 12px; font-family: monospace; }
+    .screenshot-link { color: #3b82f6; font-size: 12px; text-decoration: none; }
+    .bug-section { margin-top: 40px; }
+    .bug-card { background: white; border-radius: 12px; padding: 24px; margin-bottom: 16px;
+                box-shadow: 0 2px 8px rgba(0,0,0,0.08); border-left: 4px solid #ef4444; }
+    .bug-card.high { border-color: #f59e0b; }
+    .bug-card.medium { border-color: #3b82f6; }
+    .bug-card.low { border-color: #10b981; }
+    .bug-title { font-weight: 700; font-size: 16px; margin-bottom: 8px; }
+    .bug-meta { font-size: 12px; color: #666; margin-bottom: 12px; }
+    .bug-section-title { font-weight: 600; margin: 12px 0 4px; font-size: 13px; color: #374151; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 4px; font-size: 13px; }
+    .footer { text-align: center; padding: 24px; color: #999; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>Test Report — People Tasks Screen Test Suite</h1>
+    <p>Run ID: people_tasks &nbsp;|&nbsp; 2026-04-08T12:28:27.924353 &nbsp;|&nbsp;
+       Duration: 3m 36s</p>
+  </div>
+
+  <div class="summary">
+    <div class="card"><div class="value info">44</div><div class="label">Total Tests</div></div>
+    <div class="card"><div class="value pass">35</div><div class="label">Passed</div></div>
+    <div class="card"><div class="value fail">9</div><div class="label">Failed</div></div>
+    <div class="card"><div class="value warn">
+      79.5%</div><div class="label">Pass Rate</div></div>
+  </div>
+
+  <div class="section">
+    <h2>Test Results</h2>
+    <table>
+      <thead>
+        <tr><th>#</th><th>Test Name</th><th>Status</th><th>Duration</th><th>URL</th><th>Error / Details</th></tr>
+      </thead>
+      <tbody>
+      
+        <tr>
+          <td>1</td>
+          <td>My Tasks Tab Visible</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>68193ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/Home/Dashboard</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>2</td>
+          <td>Team Tasks Tab Visible</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>30918ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/Home/Dashboard</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>3</td>
+          <td>Filter Button Visible</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>30868ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/Home/Dashboard</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>4</td>
+          <td>Create Task Button Visible</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>30867ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>5</td>
+          <td>Search Input Visible</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>31224ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>6</td>
+          <td>Task Listing Visible</td>
+          <td><span class="badge badge-fail">FAIL</span></td>
+          <td>23627ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            <span class="error-msg">Task listing table is not visible</span>
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>7</td>
+          <td>Switch to My Tasks Tab</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>24ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>8</td>
+          <td>Switch to Team Tasks Tab</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>10ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>9</td>
+          <td>Todo Sub-Tab in My Tasks</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>17ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>10</td>
+          <td>Completed Sub-Tab in My Tasks</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>17ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>11</td>
+          <td>Pickup Sub-Tab in My Tasks</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>16ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>12</td>
+          <td>Todo Sub-Tab in Team Tasks</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>17ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>13</td>
+          <td>Completed Sub-Tab in Team Tasks</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>15ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>14</td>
+          <td>Pickup Tab Not in Team Tasks</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>3ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>15</td>
+          <td>Open Filter Panel</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>10ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>16</td>
+          <td>My Tasks Has Task Filter</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>10ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>17</td>
+          <td>My Tasks Has Due Date Filter</td>
+          <td><span class="badge badge-fail">FAIL</span></td>
+          <td>7ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            <span class="error-msg">Due Date filter not found in My Tasks</span>
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>18</td>
+          <td>My Tasks Has Employee Location Filter</td>
+          <td><span class="badge badge-fail">FAIL</span></td>
+          <td>10ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            <span class="error-msg">Employee Location filter not found</span>
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>19</td>
+          <td>My Tasks Has Employee Filter</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>7ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>20</td>
+          <td>Team Tasks Has Task Filter</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>15ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>21</td>
+          <td>Team Tasks Has Employee Filter</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>15ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>22</td>
+          <td>Team Tasks No Location Filter</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>9ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>23</td>
+          <td>Reset Filters</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>11ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>24</td>
+          <td>Apply Filters</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>11ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>25</td>
+          <td>Search by Task Name</td>
+          <td><span class="badge badge-fail">FAIL</span></td>
+          <td>10ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            <span class="error-msg">Search returned no results</span>
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>26</td>
+          <td>Search Empty Result</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>10ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>27</td>
+          <td>Clear Search</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>15ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>28</td>
+          <td>Search Filters Results</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>3ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>29</td>
+          <td>Create Task Button Dropdown</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>9ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>30</td>
+          <td>Dev Plan Option Visible</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>3ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>31</td>
+          <td>General Task Option Visible</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>3ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>32</td>
+          <td>Column Headers Visible</td>
+          <td><span class="badge badge-fail">FAIL</span></td>
+          <td>7ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            <span class="error-msg">Not all headers visible. Expected: ['Task', 'Due Date', 'Assigned For', 'Actions'], Got: []</span>
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>33</td>
+          <td>Tab Count Badges</td>
+          <td><span class="badge badge-fail">FAIL</span></td>
+          <td>6ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            <span class="error-msg">My Tasks tab is not visible</span>
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>34</td>
+          <td>Task Row Alignment</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>6ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>35</td>
+          <td>Button Styling Consistency</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>7ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>36</td>
+          <td>Tab Styling Consistency</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>5ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>37</td>
+          <td>Responsive Layout</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>6ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>38</td>
+          <td>Filter Panel Layout</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>10ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>39</td>
+          <td>Pagination Display</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>6ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>40</td>
+          <td>Tasks Load on Page Open</td>
+          <td><span class="badge badge-fail">FAIL</span></td>
+          <td>6ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            <span class="error-msg">No tasks loaded</span>
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>41</td>
+          <td>Task Data Displayed Correctly</td>
+          <td><span class="badge badge-fail">FAIL</span></td>
+          <td>5ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            <span class="error-msg">No tasks found</span>
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>42</td>
+          <td>Action Buttons Present</td>
+          <td><span class="badge badge-fail">FAIL</span></td>
+          <td>10ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            <span class="error-msg">Task listing table is not visible</span>
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>43</td>
+          <td>Pagination Works</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>6ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+        <tr>
+          <td>44</td>
+          <td>Page Size Selector Works</td>
+          <td><span class="badge badge-pass">PASS</span></td>
+          <td>3ms</td>
+          <td style="font-size:12px;max-width:200px;overflow:hidden;text-overflow:ellipsis">https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment</td>
+          <td>
+            
+            
+            
+          </td>
+        </tr>
+      
+      </tbody>
+    </table>
+  </div>
+
+  
+
+  <div class="footer">
+    Generated by AI Web Testing Framework &nbsp;|&nbsp; 2026-04-08 12:28:27
+  </div>
+</body>
+</html>

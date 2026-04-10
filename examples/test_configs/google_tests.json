@@ -1,0 +1,69 @@
+{
+  "id": "suite-google-001",
+  "name": "Google Search Test Suite",
+  "url": "https://www.google.com",
+  "description": "Functional tests for Google Search",
+  "tests": [
+    {
+      "id": "tc-g-001",
+      "name": "Google Homepage Loads",
+      "description": "Verify the Google homepage loads and shows search input",
+      "priority": "high",
+      "tags": ["smoke"],
+      "steps": [
+        { "action": "navigate", "locator": "https://www.google.com", "description": "Navigate to Google" },
+        { "action": "wait", "description": "Wait for page to stabilize" }
+      ],
+      "assertions": [
+        { "type": "visible", "locator": "input[name='q']", "description": "Search box is visible" },
+        { "type": "title", "expected": "Google", "description": "Title contains Google" }
+      ]
+    },
+    {
+      "id": "tc-g-002",
+      "name": "Search for a Query",
+      "description": "Type a search query and verify results appear",
+      "priority": "high",
+      "tags": ["smoke", "functional"],
+      "steps": [
+        { "action": "navigate", "locator": "https://www.google.com", "description": "Navigate to Google" },
+        { "action": "fill", "locator": "input[name='q']", "value": "Playwright automation", "description": "Type search query" },
+        { "action": "press_key", "value": "Enter", "description": "Press Enter to search" },
+        { "action": "wait", "description": "Wait for search results" }
+      ],
+      "assertions": [
+        { "type": "url", "expected": "search", "description": "URL contains search" },
+        { "type": "visible", "locator": "#search", "description": "Search results container visible" }
+      ]
+    },
+    {
+      "id": "tc-g-003",
+      "name": "Search Button Visible",
+      "description": "Verify the Google Search button is present",
+      "priority": "medium",
+      "tags": ["smoke"],
+      "steps": [
+        { "action": "navigate", "locator": "https://www.google.com", "description": "Navigate to Google" }
+      ],
+      "assertions": [
+        { "type": "visible", "locator": "input[value='Google Search']", "description": "Google Search button visible" }
+      ]
+    },
+    {
+      "id": "tc-g-004",
+      "name": "Images Tab Navigation",
+      "description": "Click Images tab after a search and verify images load",
+      "priority": "medium",
+      "tags": ["functional"],
+      "steps": [
+        { "action": "navigate", "locator": "https://www.google.com/search?q=nature+photos", "description": "Navigate to Google search results" },
+        { "action": "wait", "description": "Wait for results" },
+        { "action": "click", "locator": "a[href*='tbm=isch']", "description": "Click Images tab" },
+        { "action": "wait", "description": "Wait for images to load" }
+      ],
+      "assertions": [
+        { "type": "url", "expected": "tbm=isch", "description": "URL indicates images search" }
+      ]
+    }
+  ]
+}

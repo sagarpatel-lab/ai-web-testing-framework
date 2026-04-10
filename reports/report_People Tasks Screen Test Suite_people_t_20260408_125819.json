@@ -1,0 +1,237 @@
+{
+  "run_id": "people_tasks",
+  "suite_name": "People Tasks Screen Test Suite",
+  "total": 6,
+  "passed": 1,
+  "failed": 5,
+  "skipped": 0,
+  "pass_rate": 16.666666666666664,
+  "duration_ms": 218583.13,
+  "started_at": "2026-04-08T12:58:19.708366",
+  "results": [
+    {
+      "id": "smoke_001",
+      "test_name": "My Tasks Tab Visible",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 130161.6,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-08T12:56:51.287312",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 130069.58989999839,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute smoke test",
+          "passed": true,
+          "duration_ms": 91.8390000006184,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "smoke_002",
+      "test_name": "Team Tasks Tab Visible",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 88383.29,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": "Team Tasks tab is not visible",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-08T12:58:19.670711",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 88358.45919999701,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "assert",
+          "locator": "element",
+          "description": "Assertion failed: Team Tasks tab is not visible",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "smoke_003",
+      "test_name": "Filter Button Visible",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 9.81,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": "Filter button is not visible",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-08T12:58:19.680746",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 4.343599997810088,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "assert",
+          "locator": "element",
+          "description": "Assertion failed: Filter button is not visible",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "smoke_004",
+      "test_name": "Create Task Button Visible",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 8.23,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": "Create Task button is not visible",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-08T12:58:19.689110",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.5205999991158023,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "assert",
+          "locator": "element",
+          "description": "Assertion failed: Create Task button is not visible",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "smoke_005",
+      "test_name": "Search Input Visible",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 10.25,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": "Search input is not visible",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-08T12:58:19.699492",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.589399999123998,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "assert",
+          "locator": "element",
+          "description": "Assertion failed: Search input is not visible",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "smoke_006",
+      "test_name": "Task Listing Visible",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 8.53,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": "Task listing table is not visible",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-08T12:58:19.708155",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 3.406100004212931,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "assert",
+          "locator": "element",
+          "description": "Assertion failed: Task listing table is not visible",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    }
+  ],
+  "bug_reports": [],
+  "generated_at": "2026-04-08T12:58:19.725942"
+}

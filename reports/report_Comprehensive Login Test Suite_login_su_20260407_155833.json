@@ -1,0 +1,459 @@
+{
+  "run_id": "login_suite",
+  "suite_name": "Comprehensive Login Test Suite",
+  "total": 12,
+  "passed": 12,
+  "failed": 0,
+  "skipped": 0,
+  "pass_rate": 100.0,
+  "duration_ms": 74101.64,
+  "started_at": "2026-04-07T15:58:33.295720",
+  "results": [
+    {
+      "id": "positive_001",
+      "test_name": "Valid Login with Correct Credentials",
+      "suite_name": "Login Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 9264.39,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T15:57:29.789854",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "https://opssite.workpulse.com/Home/Dashboard",
+          "description": "Navigate to login page",
+          "passed": true,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "login",
+          "locator": "form",
+          "description": "Login with valid username, password, and access ID",
+          "passed": true,
+          "duration_ms": 9264.39179999943,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "positive_002",
+      "test_name": "Valid Login with Different Access ID",
+      "suite_name": "Login Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 9340.44,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T15:57:40.118529",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "https://opssite.workpulse.com/Home/Dashboard",
+          "description": "Navigate to login page",
+          "passed": true,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "login",
+          "locator": "form",
+          "description": "Verify login works with alternate valid access ID",
+          "passed": true,
+          "duration_ms": 9340.440899999521,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "negative_001",
+      "test_name": "Invalid Password",
+      "suite_name": "Login Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 4304.54,
+      "page_url": "https://opslogin.workpulse.com/core/login?signin=7a8e65d25485d0789c8b2593f1974a77",
+      "error": "Login appears to have failed; an error message is visible on the page.",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T15:57:45.233484",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "https://opssite.workpulse.com/Home/Dashboard",
+          "description": "Navigate to login page",
+          "passed": true,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "login",
+          "locator": "form",
+          "description": "Login attempt with correct username but wrong password",
+          "passed": true,
+          "duration_ms": 4304.544999999052,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "negative_002",
+      "test_name": "Invalid Username",
+      "suite_name": "Login Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 4795.71,
+      "page_url": "https://opslogin.workpulse.com/core/login?signin=58e85a8b64c0a0bd2d2fd1180e5038f7",
+      "error": "Login appears to have failed; an error message is visible on the page.",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T15:57:50.871955",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "https://opssite.workpulse.com/Home/Dashboard",
+          "description": "Navigate to login page",
+          "passed": true,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "login",
+          "locator": "form",
+          "description": "Login attempt with non-existent username",
+          "passed": true,
+          "duration_ms": 4795.712999999523,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "negative_003",
+      "test_name": "Invalid Access ID",
+      "suite_name": "Login Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 5263.02,
+      "page_url": "https://opslogin.workpulse.com/core/login?signin=0c7a37803c12330f23f001dd218a0c6a",
+      "error": "Login appears to have failed; an error message is visible on the page.",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T15:57:56.925488",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "https://opssite.workpulse.com/Home/Dashboard",
+          "description": "Navigate to login page",
+          "passed": true,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "login",
+          "locator": "form",
+          "description": "Login attempt with valid credentials but wrong access ID",
+          "passed": true,
+          "duration_ms": 5263.019300000451,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "negative_004",
+      "test_name": "Empty Username",
+      "suite_name": "Login Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 4123.16,
+      "page_url": "https://opslogin.workpulse.com/core/login?signin=1b1e40326679f1dee104e8efcad2567d",
+      "error": "Login success could not be confirmed. Set LOGIN_SUCCESS_URL_CONTAINS, LOGIN_SUCCESS_SELECTOR, or LOGIN_SUCCESS_TEXT in .env.",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T15:58:01.832330",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "https://opssite.workpulse.com/Home/Dashboard",
+          "description": "Navigate to login page",
+          "passed": true,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "login",
+          "locator": "form",
+          "description": "Login attempt with empty username field",
+          "passed": true,
+          "duration_ms": 4123.16009999995,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "negative_005",
+      "test_name": "Empty Password",
+      "suite_name": "Login Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 4151.08,
+      "page_url": "https://opslogin.workpulse.com/core/login?signin=08fc9cc3137f5c3d9695084dfc1de7e1",
+      "error": "Login success could not be confirmed. Set LOGIN_SUCCESS_URL_CONTAINS, LOGIN_SUCCESS_SELECTOR, or LOGIN_SUCCESS_TEXT in .env.",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T15:58:06.927303",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "https://opssite.workpulse.com/Home/Dashboard",
+          "description": "Navigate to login page",
+          "passed": true,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "login",
+          "locator": "form",
+          "description": "Login attempt with empty password field",
+          "passed": true,
+          "duration_ms": 4151.080899999215,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "negative_006",
+      "test_name": "Empty Access ID",
+      "suite_name": "Login Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 4279.76,
+      "page_url": "https://opslogin.workpulse.com/core/login?signin=6669f0d588b27957055d24bbf15a6fe6",
+      "error": "Login success could not be confirmed. Set LOGIN_SUCCESS_URL_CONTAINS, LOGIN_SUCCESS_SELECTOR, or LOGIN_SUCCESS_TEXT in .env.",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T15:58:12.061138",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "https://opssite.workpulse.com/Home/Dashboard",
+          "description": "Navigate to login page",
+          "passed": true,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "login",
+          "locator": "form",
+          "description": "Login attempt with empty access ID field",
+          "passed": true,
+          "duration_ms": 4279.760900000838,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "negative_007",
+      "test_name": "All Fields Empty",
+      "suite_name": "Login Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 4011.73,
+      "page_url": "https://opslogin.workpulse.com/core/login?signin=57eb485794cb695ad976ab91b5e89050",
+      "error": "Login success could not be confirmed. Set LOGIN_SUCCESS_URL_CONTAINS, LOGIN_SUCCESS_SELECTOR, or LOGIN_SUCCESS_TEXT in .env.",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T15:58:16.990098",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "https://opssite.workpulse.com/Home/Dashboard",
+          "description": "Navigate to login page",
+          "passed": true,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "login",
+          "locator": "form",
+          "description": "Login attempt with all credentials empty",
+          "passed": true,
+          "duration_ms": 4011.728299999959,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "negative_008",
+      "test_name": "SQL Injection in Username",
+      "suite_name": "Login Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 4370.11,
+      "page_url": "https://opslogin.workpulse.com/core/login?signin=1f58fa58972e9b313d2a86654adc47cd",
+      "error": "Login appears to have failed; an error message is visible on the page.",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T15:58:22.411311",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "https://opssite.workpulse.com/Home/Dashboard",
+          "description": "Navigate to login page",
+          "passed": true,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "login",
+          "locator": "form",
+          "description": "Attempt SQL injection in username field",
+          "passed": true,
+          "duration_ms": 4370.108800001617,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "negative_009",
+      "test_name": "Special Characters in Password",
+      "suite_name": "Login Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 4672.57,
+      "page_url": "https://opslogin.workpulse.com/core/login?signin=562b92aab7851f0aaf11f2350026ce55",
+      "error": "Login appears to have failed; an error message is visible on the page.",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T15:58:27.898666",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "https://opssite.workpulse.com/Home/Dashboard",
+          "description": "Navigate to login page",
+          "passed": true,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "login",
+          "locator": "form",
+          "description": "Login with special characters in password",
+          "passed": true,
+          "duration_ms": 4672.570299999279,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "negative_010",
+      "test_name": "Very Long Username",
+      "suite_name": "Login Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 4285.28,
+      "page_url": "https://opslogin.workpulse.com/core/login?signin=6065f51a1b4c3eabdd6a8741764cd2e1",
+      "error": "Login appears to have failed; an error message is visible on the page.",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T15:58:32.990086",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "https://opssite.workpulse.com/Home/Dashboard",
+          "description": "Navigate to login page",
+          "passed": true,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "login",
+          "locator": "form",
+          "description": "Login attempt with extremely long username",
+          "passed": true,
+          "duration_ms": 4285.283499999423,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    }
+  ],
+  "bug_reports": [],
+  "generated_at": "2026-04-07T15:58:33.311670"
+}

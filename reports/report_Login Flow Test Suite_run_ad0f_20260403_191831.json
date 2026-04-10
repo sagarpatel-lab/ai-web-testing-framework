@@ -1,0 +1,273 @@
+{
+  "run_id": "run_ad0ff857",
+  "suite_name": "Login Flow Test Suite",
+  "total": 4,
+  "passed": 4,
+  "failed": 0,
+  "skipped": 0,
+  "pass_rate": 100.0,
+  "duration_ms": 27614.29,
+  "started_at": "2026-04-03T19:18:31.431016",
+  "results": [
+    {
+      "id": "result_92b75431",
+      "test_name": "Successful Login",
+      "suite_name": "Login Flow Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 6956.94,
+      "page_url": "https://the-internet.herokuapp.com/secure",
+      "error": "",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-03T19:18:03.816728",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "https://the-internet.herokuapp.com/login",
+          "description": "Navigate to login page",
+          "passed": true,
+          "duration_ms": 4675.81469999277,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "fill",
+          "locator": "#username",
+          "description": "Enter username",
+          "passed": true,
+          "duration_ms": 49.837500002468005,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 3,
+          "action": "fill",
+          "locator": "#password",
+          "description": "Enter password",
+          "passed": true,
+          "duration_ms": 10.869699995964766,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 4,
+          "action": "click",
+          "locator": "button[type='submit']",
+          "description": "Click login button",
+          "passed": true,
+          "duration_ms": 703.5515999887139,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 5,
+          "action": "wait",
+          "locator": "",
+          "description": "Wait for redirect",
+          "passed": true,
+          "duration_ms": 547.3588000168093,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "result_6340b4d1",
+      "test_name": "Failed Login â€” Wrong Password",
+      "suite_name": "Login Flow Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 6707.18,
+      "page_url": "https://the-internet.herokuapp.com/login",
+      "error": "",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-03T19:18:10.857050",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "https://the-internet.herokuapp.com/login",
+          "description": "Navigate to login page",
+          "passed": true,
+          "duration_ms": 4504.903399996692,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "fill",
+          "locator": "#username",
+          "description": "Enter username",
+          "passed": true,
+          "duration_ms": 57.167200022377074,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 3,
+          "action": "fill",
+          "locator": "#password",
+          "description": "Enter wrong password",
+          "passed": true,
+          "duration_ms": 10.960600018734112,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 4,
+          "action": "click",
+          "locator": "button[type='submit']",
+          "description": "Click login button",
+          "passed": true,
+          "duration_ms": 681.8412000138778,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 5,
+          "action": "wait",
+          "locator": "",
+          "description": "Wait for error",
+          "passed": true,
+          "duration_ms": 549.8145000019576,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "result_8f3cbb37",
+      "test_name": "Login Page Elements Visible",
+      "suite_name": "Login Flow Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 5532.74,
+      "page_url": "https://the-internet.herokuapp.com/login",
+      "error": "",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-03T19:18:17.638069",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "https://the-internet.herokuapp.com/login",
+          "description": "Navigate to login page",
+          "passed": true,
+          "duration_ms": 4616.7072000098415,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "result_a1979adf",
+      "test_name": "Logout After Login",
+      "suite_name": "Login Flow Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 8106.33,
+      "page_url": "https://the-internet.herokuapp.com/login",
+      "error": "",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-03T19:18:23.244595",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "https://the-internet.herokuapp.com/login",
+          "description": "Navigate to login page",
+          "passed": true,
+          "duration_ms": 4605.90389999561,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "fill",
+          "locator": "#username",
+          "description": "Enter username",
+          "passed": true,
+          "duration_ms": 61.40050000976771,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 3,
+          "action": "fill",
+          "locator": "#password",
+          "description": "Enter password",
+          "passed": true,
+          "duration_ms": 10.30910000554286,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 4,
+          "action": "click",
+          "locator": "button[type='submit']",
+          "description": "Click login",
+          "passed": true,
+          "duration_ms": 682.2548999916762,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 5,
+          "action": "wait",
+          "locator": "",
+          "description": "Wait for secure page",
+          "passed": true,
+          "duration_ms": 561.9791999924928,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 6,
+          "action": "click",
+          "locator": "a[href='/logout']",
+          "description": "Click logout",
+          "passed": true,
+          "duration_ms": 691.9575000065379,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 7,
+          "action": "wait",
+          "locator": "",
+          "description": "Wait for redirect to login",
+          "passed": true,
+          "duration_ms": 540.8446000074036,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    }
+  ],
+  "bug_reports": [],
+  "generated_at": "2026-04-03T19:18:31.457091"
+}

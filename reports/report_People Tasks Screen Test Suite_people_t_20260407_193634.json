@@ -1,0 +1,1643 @@
+{
+  "run_id": "people_tasks",
+  "suite_name": "People Tasks Screen Test Suite",
+  "total": 44,
+  "passed": 17,
+  "failed": 27,
+  "skipped": 0,
+  "pass_rate": 38.63636363636363,
+  "duration_ms": 228029.53,
+  "started_at": "2026-04-07T19:36:34.689247",
+  "results": [
+    {
+      "id": "smoke_001",
+      "test_name": "My Tasks Tab Visible",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 23.44,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:32:46.683721",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 0.0037999998312443495,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute smoke test",
+          "passed": true,
+          "duration_ms": 23.41569999771309,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "smoke_002",
+      "test_name": "Team Tasks Tab Visible",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 985.94,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:32:47.669792",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 958.9362999977311,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute smoke test",
+          "passed": true,
+          "duration_ms": 26.98939999754657,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "smoke_003",
+      "test_name": "Filter Button Visible",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 821.51,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:32:48.491957",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 796.9578999982332,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute smoke test",
+          "passed": true,
+          "duration_ms": 24.54320000106236,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "smoke_004",
+      "test_name": "Create Task Button Visible",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 923.88,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:32:49.416003",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 897.9967000013858,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute smoke test",
+          "passed": true,
+          "duration_ms": 25.87100000164355,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "smoke_005",
+      "test_name": "Search Input Visible",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 852.93,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:32:50.269047",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 823.3685000013793,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute smoke test",
+          "passed": true,
+          "duration_ms": 29.540399998950306,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "smoke_006",
+      "test_name": "Task Listing Visible",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 814.26,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:32:51.083486",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 785.096200001135,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute smoke test",
+          "passed": true,
+          "duration_ms": 29.14750000127242,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "tab_001",
+      "test_name": "Switch to My Tasks Tab",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 1055.92,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:32:52.139537",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 764.3212000002677,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute functionality test",
+          "passed": true,
+          "duration_ms": 291.5869999997085,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "tab_002",
+      "test_name": "Switch to Team Tasks Tab",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 30955.21,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:33:23.094911",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 792.5110999967728,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute functionality test",
+          "passed": true,
+          "duration_ms": 30162.67429999789,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "tab_003",
+      "test_name": "Todo Sub-Tab in My Tasks",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 16015.65,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:33:39.110736",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 823.2103000009374,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute functionality test",
+          "passed": true,
+          "duration_ms": 15192.413599997963,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "tab_004",
+      "test_name": "Completed Sub-Tab in My Tasks",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 15985.78,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:33:55.096888",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 803.468599999178,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute functionality test",
+          "passed": true,
+          "duration_ms": 15182.303199999296,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "tab_005",
+      "test_name": "Pickup Sub-Tab in My Tasks",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 45960.1,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"text=/Pickup|pickup/\")\n",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:34:41.057284",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 774.4556999969063,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "error",
+          "locator": "unknown",
+          "description": "Error: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\"text=/Pickup|pickup/\")\n",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "tab_006",
+      "test_name": "Todo Sub-Tab in Team Tasks",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 46188.4,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:35:27.245950",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 985.2806999988388,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute functionality test",
+          "passed": true,
+          "duration_ms": 45203.09459999771,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "tab_007",
+      "test_name": "Completed Sub-Tab in Team Tasks",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 46189.22,
+      "page_url": "https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:36:13.435389",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 991.579500001535,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute functionality test",
+          "passed": true,
+          "duration_ms": 45197.62769999943,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "tab_008",
+      "test_name": "Pickup Tab Not in Team Tasks",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 887.63,
+      "page_url": "https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:36:14.323102",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 887.6153000019258,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute functionality test",
+          "passed": true,
+          "duration_ms": 0.0032999996619764715,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "filter_001",
+      "test_name": "Open Filter Panel",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 1086.21,
+      "page_url": "https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment",
+      "error": "Locator.click: Unexpected token \"/\" while parsing css selector \"button:has-text(/Filter|filter/), [class*='filter']\". Did you mean to CSS.escape it?\nCall log:\n  - waiting for button:has-text(/Filter|filter/), [class*='filter']\n",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:36:15.456761",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 925.8886000025086,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "error",
+          "locator": "unknown",
+          "description": "Error: Locator.click: Unexpected token \"/\" while parsing css selector \"button:has-text(/Filter|filter/), [class*='filter']\". Did you mean to CSS.escape it?\nCall log:\n  - waiting for button:has-text(/Filter|filter/), [class*='filter']\n",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "filter_002",
+      "test_name": "My Tasks Has Task Filter",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 931.29,
+      "page_url": "https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment",
+      "error": "Locator.click: Unexpected token \"/\" while parsing css selector \"button:has-text(/Filter|filter/), [class*='filter']\". Did you mean to CSS.escape it?\nCall log:\n  - waiting for button:has-text(/Filter|filter/), [class*='filter']\n",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:36:16.388209",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 908.5233000005246,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "error",
+          "locator": "unknown",
+          "description": "Error: Locator.click: Unexpected token \"/\" while parsing css selector \"button:has-text(/Filter|filter/), [class*='filter']\". Did you mean to CSS.escape it?\nCall log:\n  - waiting for button:has-text(/Filter|filter/), [class*='filter']\n",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "filter_003",
+      "test_name": "My Tasks Has Due Date Filter",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 872.44,
+      "page_url": "https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment",
+      "error": "Locator.click: Unexpected token \"/\" while parsing css selector \"button:has-text(/Filter|filter/), [class*='filter']\". Did you mean to CSS.escape it?\nCall log:\n  - waiting for button:has-text(/Filter|filter/), [class*='filter']\n",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:36:17.260866",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 843.5572000016691,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "error",
+          "locator": "unknown",
+          "description": "Error: Locator.click: Unexpected token \"/\" while parsing css selector \"button:has-text(/Filter|filter/), [class*='filter']\". Did you mean to CSS.escape it?\nCall log:\n  - waiting for button:has-text(/Filter|filter/), [class*='filter']\n",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "filter_004",
+      "test_name": "My Tasks Has Employee Location Filter",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 852.47,
+      "page_url": "https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment",
+      "error": "Locator.click: Unexpected token \"/\" while parsing css selector \"button:has-text(/Filter|filter/), [class*='filter']\". Did you mean to CSS.escape it?\nCall log:\n  - waiting for button:has-text(/Filter|filter/), [class*='filter']\n",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:36:18.113431",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 842.6620999998704,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "error",
+          "locator": "unknown",
+          "description": "Error: Locator.click: Unexpected token \"/\" while parsing css selector \"button:has-text(/Filter|filter/), [class*='filter']\". Did you mean to CSS.escape it?\nCall log:\n  - waiting for button:has-text(/Filter|filter/), [class*='filter']\n",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "filter_005",
+      "test_name": "My Tasks Has Employee Filter",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 864.07,
+      "page_url": "https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment",
+      "error": "Locator.click: Unexpected token \"/\" while parsing css selector \"button:has-text(/Filter|filter/), [class*='filter']\". Did you mean to CSS.escape it?\nCall log:\n  - waiting for button:has-text(/Filter|filter/), [class*='filter']\n",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:36:18.977885",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 851.4471000016783,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "error",
+          "locator": "unknown",
+          "description": "Error: Locator.click: Unexpected token \"/\" while parsing css selector \"button:has-text(/Filter|filter/), [class*='filter']\". Did you mean to CSS.escape it?\nCall log:\n  - waiting for button:has-text(/Filter|filter/), [class*='filter']\n",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "filter_006",
+      "test_name": "Team Tasks Has Task Filter",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 867.0,
+      "page_url": "https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment",
+      "error": "Locator.click: Unexpected token \"/\" while parsing css selector \"button:has-text(/Filter|filter/), [class*='filter']\". Did you mean to CSS.escape it?\nCall log:\n  - waiting for button:has-text(/Filter|filter/), [class*='filter']\n",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:36:19.844976",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 854.4005000003381,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "error",
+          "locator": "unknown",
+          "description": "Error: Locator.click: Unexpected token \"/\" while parsing css selector \"button:has-text(/Filter|filter/), [class*='filter']\". Did you mean to CSS.escape it?\nCall log:\n  - waiting for button:has-text(/Filter|filter/), [class*='filter']\n",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "filter_007",
+      "test_name": "Team Tasks Has Employee Filter",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 881.47,
+      "page_url": "https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment",
+      "error": "Locator.click: Unexpected token \"/\" while parsing css selector \"button:has-text(/Filter|filter/), [class*='filter']\". Did you mean to CSS.escape it?\nCall log:\n  - waiting for button:has-text(/Filter|filter/), [class*='filter']\n",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:36:20.749221",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 872.0333000019309,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "error",
+          "locator": "unknown",
+          "description": "Error: Locator.click: Unexpected token \"/\" while parsing css selector \"button:has-text(/Filter|filter/), [class*='filter']\". Did you mean to CSS.escape it?\nCall log:\n  - waiting for button:has-text(/Filter|filter/), [class*='filter']\n",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "filter_008",
+      "test_name": "Team Tasks No Location Filter",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 846.72,
+      "page_url": "https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment",
+      "error": "Locator.click: Unexpected token \"/\" while parsing css selector \"button:has-text(/Filter|filter/), [class*='filter']\". Did you mean to CSS.escape it?\nCall log:\n  - waiting for button:has-text(/Filter|filter/), [class*='filter']\n",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:36:21.596089",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 834.4195999998192,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "error",
+          "locator": "unknown",
+          "description": "Error: Locator.click: Unexpected token \"/\" while parsing css selector \"button:has-text(/Filter|filter/), [class*='filter']\". Did you mean to CSS.escape it?\nCall log:\n  - waiting for button:has-text(/Filter|filter/), [class*='filter']\n",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "filter_009",
+      "test_name": "Reset Filters",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 984.47,
+      "page_url": "https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment",
+      "error": "Locator.click: Unexpected token \"/\" while parsing css selector \"button:has-text(/Filter|filter/), [class*='filter']\". Did you mean to CSS.escape it?\nCall log:\n  - waiting for button:has-text(/Filter|filter/), [class*='filter']\n",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:36:22.580714",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 976.0160000005271,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "error",
+          "locator": "unknown",
+          "description": "Error: Locator.click: Unexpected token \"/\" while parsing css selector \"button:has-text(/Filter|filter/), [class*='filter']\". Did you mean to CSS.escape it?\nCall log:\n  - waiting for button:has-text(/Filter|filter/), [class*='filter']\n",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "filter_010",
+      "test_name": "Apply Filters",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 925.19,
+      "page_url": "https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment",
+      "error": "Locator.click: Unexpected token \"/\" while parsing css selector \"button:has-text(/Filter|filter/), [class*='filter']\". Did you mean to CSS.escape it?\nCall log:\n  - waiting for button:has-text(/Filter|filter/), [class*='filter']\n",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:36:23.506026",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 912.2609999976703,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "error",
+          "locator": "unknown",
+          "description": "Error: Locator.click: Unexpected token \"/\" while parsing css selector \"button:has-text(/Filter|filter/), [class*='filter']\". Did you mean to CSS.escape it?\nCall log:\n  - waiting for button:has-text(/Filter|filter/), [class*='filter']\n",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "search_001",
+      "test_name": "Search by Task Name",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 11053.86,
+      "page_url": "https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment",
+      "error": "Locator.fill: Target page, context or browser has been closed",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:36:34.560094",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 868.1958000015584,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "error",
+          "locator": "unknown",
+          "description": "Error: Locator.fill: Target page, context or browser has been closed",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "search_002",
+      "test_name": "Search Empty Result",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 20.37,
+      "page_url": "https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment",
+      "error": "Locator.fill: Target page, context or browser has been closed",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:36:34.583107",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 3.2448999991174787,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "error",
+          "locator": "unknown",
+          "description": "Error: Locator.fill: Target page, context or browser has been closed",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "search_003",
+      "test_name": "Clear Search",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 9.89,
+      "page_url": "https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment",
+      "error": "Locator.fill: Target page, context or browser has been closed",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:36:34.593317",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 4.167099999904167,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "error",
+          "locator": "unknown",
+          "description": "Error: Locator.fill: Target page, context or browser has been closed",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "search_004",
+      "test_name": "Search Filters Results",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 2.77,
+      "page_url": "https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:36:34.596270",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.76040000244393,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "search_with_filter",
+          "locator": "People Tasks",
+          "description": "Execute search test",
+          "passed": true,
+          "duration_ms": 0.0031000017770566046,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "create_001",
+      "test_name": "Create Task Button Dropdown",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 8.64,
+      "page_url": "https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment",
+      "error": "Locator.click: Target page, context or browser has been closed",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:36:34.605100",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.7403000021877233,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "error",
+          "locator": "unknown",
+          "description": "Error: Locator.click: Target page, context or browser has been closed",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "create_002",
+      "test_name": "Dev Plan Option Visible",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 2.35,
+      "page_url": "https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:36:34.607594",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.3393999981635716,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify_dev_plan_option",
+          "locator": "People Tasks",
+          "description": "Execute functionality test",
+          "passed": true,
+          "duration_ms": 0.0032999996619764715,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "create_003",
+      "test_name": "General Task Option Visible",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 2.97,
+      "page_url": "https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:36:34.610710",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.9641999972227495,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify_general_task_option",
+          "locator": "People Tasks",
+          "description": "Execute functionality test",
+          "passed": true,
+          "duration_ms": 0.0024000000848900527,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "ui_001",
+      "test_name": "Column Headers Visible",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 4.67,
+      "page_url": "https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment",
+      "error": "Not all headers visible. Expected: ['Task', 'Due Date', 'Assigned For', 'Actions'], Got: []",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:36:34.615529",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.4095999979181215,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "assert",
+          "locator": "element",
+          "description": "Assertion failed: Not all headers visible. Expected: ['Task', 'Due Date', 'Assigned For', 'Actions'], Got: []",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "ui_002",
+      "test_name": "Tab Count Badges",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 9.81,
+      "page_url": "https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment",
+      "error": "My Tasks tab is not visible",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:36:34.625444",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.417699997749878,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "assert",
+          "locator": "element",
+          "description": "Assertion failed: My Tasks tab is not visible",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "ui_003",
+      "test_name": "Task Row Alignment",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 4.41,
+      "page_url": "https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment",
+      "error": "Locator.count: Target page, context or browser has been closed",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:36:34.630014",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.377500000875443,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "error",
+          "locator": "unknown",
+          "description": "Error: Locator.count: Target page, context or browser has been closed",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "ui_004",
+      "test_name": "Button Styling Consistency",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 4.53,
+      "page_url": "https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment",
+      "error": "Locator.count: Target page, context or browser has been closed",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:36:34.634687",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.4907000006351154,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "error",
+          "locator": "unknown",
+          "description": "Error: Locator.count: Target page, context or browser has been closed",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "ui_005",
+      "test_name": "Tab Styling Consistency",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 6.7,
+      "page_url": "https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment",
+      "error": "Locator.count: Target page, context or browser has been closed",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:36:34.641567",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 4.497099998843623,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "error",
+          "locator": "unknown",
+          "description": "Error: Locator.count: Target page, context or browser has been closed",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "ui_006",
+      "test_name": "Responsive Layout",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 4.41,
+      "page_url": "https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment",
+      "error": "Locator.inner_text: Target page, context or browser has been closed",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:36:34.646085",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.3336000012932345,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "error",
+          "locator": "unknown",
+          "description": "Error: Locator.inner_text: Target page, context or browser has been closed",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "ui_007",
+      "test_name": "Filter Panel Layout",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 9.79,
+      "page_url": "https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment",
+      "error": "Locator.click: Target page, context or browser has been closed",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:36:34.655992",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.3327999988396186,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "error",
+          "locator": "unknown",
+          "description": "Error: Locator.click: Target page, context or browser has been closed",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "ui_008",
+      "test_name": "Pagination Display",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 4.55,
+      "page_url": "https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment",
+      "error": "Locator.count: Target page, context or browser has been closed",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:36:34.660689",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.542499998526182,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "error",
+          "locator": "unknown",
+          "description": "Error: Locator.count: Target page, context or browser has been closed",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "listing_001",
+      "test_name": "Tasks Load on Page Open",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 4.59,
+      "page_url": "https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment",
+      "error": "Locator.count: Target page, context or browser has been closed",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:36:34.665385",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.4667999969096854,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "error",
+          "locator": "unknown",
+          "description": "Error: Locator.count: Target page, context or browser has been closed",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "listing_002",
+      "test_name": "Task Data Displayed Correctly",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 6.52,
+      "page_url": "https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment",
+      "error": "Locator.count: Target page, context or browser has been closed",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:36:34.672017",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.2828999972261954,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "error",
+          "locator": "unknown",
+          "description": "Error: Locator.count: Target page, context or browser has been closed",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "listing_003",
+      "test_name": "Action Buttons Present",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 7.14,
+      "page_url": "https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment",
+      "error": "Task listing table is not visible",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:36:34.679302",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.42650000291178,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "assert",
+          "locator": "element",
+          "description": "Assertion failed: Task listing table is not visible",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "listing_004",
+      "test_name": "Pagination Works",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 4.31,
+      "page_url": "https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment",
+      "error": "Locator.count: Target page, context or browser has been closed",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:36:34.683745",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.2772000011173077,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "error",
+          "locator": "unknown",
+          "description": "Error: Locator.count: Target page, context or browser has been closed",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "listing_005",
+      "test_name": "Page Size Selector Works",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 4.89,
+      "page_url": "https://opssite.workpulse.com/PeopleAssessment#wpapp#/people/assessment",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:36:34.688788",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 4.843399998208042,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute functionality test",
+          "passed": true,
+          "duration_ms": 0.016599999071331695,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    }
+  ],
+  "bug_reports": [],
+  "generated_at": "2026-04-07T19:36:34.707692"
+}

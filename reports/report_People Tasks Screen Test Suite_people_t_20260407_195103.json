@@ -1,0 +1,1544 @@
+{
+  "run_id": "people_tasks",
+  "suite_name": "People Tasks Screen Test Suite",
+  "total": 44,
+  "passed": 36,
+  "failed": 8,
+  "skipped": 0,
+  "pass_rate": 81.81818181818183,
+  "duration_ms": 75738.08,
+  "started_at": "2026-04-07T19:51:03.123925",
+  "results": [
+    {
+      "id": "smoke_001",
+      "test_name": "My Tasks Tab Visible",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 30049.74,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:50:17.436085",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 30015.719799997896,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute smoke test",
+          "passed": true,
+          "duration_ms": 33.59400000044843,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "smoke_002",
+      "test_name": "Team Tasks Tab Visible",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 3562.83,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:50:20.999061",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 3539.2159999973956,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute smoke test",
+          "passed": true,
+          "duration_ms": 23.423400001775008,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "smoke_003",
+      "test_name": "Filter Button Visible",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 2803.79,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:50:23.803061",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2783.934200000658,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute smoke test",
+          "passed": true,
+          "duration_ms": 19.381499998416984,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "smoke_004",
+      "test_name": "Create Task Button Visible",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 2844.75,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:50:26.647988",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2821.9108000012056,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute smoke test",
+          "passed": true,
+          "duration_ms": 22.529299996676855,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "smoke_005",
+      "test_name": "Search Input Visible",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 2797.95,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:50:29.446079",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2761.6451000030793,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute smoke test",
+          "passed": true,
+          "duration_ms": 36.041300001670606,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "smoke_006",
+      "test_name": "Task Listing Visible",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 2824.32,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:50:32.270578",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2803.3084999988205,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute smoke test",
+          "passed": true,
+          "duration_ms": 20.81990000078804,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "tab_001",
+      "test_name": "Switch to My Tasks Tab",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 3131.62,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:50:35.402410",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2886.3318000003346,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute functionality test",
+          "passed": true,
+          "duration_ms": 245.0420999994094,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "tab_002",
+      "test_name": "Switch to Team Tasks Tab",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 27372.48,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:02.775033",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 3480.526200000895,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute functionality test",
+          "passed": true,
+          "duration_ms": 23891.27870000084,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "tab_003",
+      "test_name": "Todo Sub-Tab in My Tasks",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 38.87,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:02.814000",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 23.420000001351582,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute functionality test",
+          "passed": true,
+          "duration_ms": 15.06130000052508,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "tab_004",
+      "test_name": "Completed Sub-Tab in My Tasks",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 18.53,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:02.832607",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 3.7465000023075845,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute functionality test",
+          "passed": true,
+          "duration_ms": 14.599999998608837,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "tab_005",
+      "test_name": "Pickup Sub-Tab in My Tasks",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 18.17,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:02.850996",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 3.162799999699928,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute functionality test",
+          "passed": true,
+          "duration_ms": 14.709700000821613,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "tab_006",
+      "test_name": "Todo Sub-Tab in Team Tasks",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 15.41,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:02.866545",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.544099999795435,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute functionality test",
+          "passed": true,
+          "duration_ms": 12.633099999220576,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "tab_007",
+      "test_name": "Completed Sub-Tab in Team Tasks",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 15.61,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:02.882285",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.449999999953434,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute functionality test",
+          "passed": true,
+          "duration_ms": 12.971799998922506,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "tab_008",
+      "test_name": "Pickup Tab Not in Team Tasks",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 2.68,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:02.885111",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.451399999699788,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute functionality test",
+          "passed": true,
+          "duration_ms": 0.004699999408330768,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "filter_001",
+      "test_name": "Open Filter Panel",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 10.52,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:02.895724",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.4004000006243587,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "open_filter",
+          "locator": "People Tasks",
+          "description": "Execute functionality test",
+          "passed": true,
+          "duration_ms": 7.955400000355439,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "filter_002",
+      "test_name": "My Tasks Has Task Filter",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 7.67,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:02.903548",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.513100000214763,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute filter test",
+          "passed": true,
+          "duration_ms": 4.936199999065138,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "filter_003",
+      "test_name": "My Tasks Has Due Date Filter",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 9.57,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": "Due Date filter not found in My Tasks",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:02.913196",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.5565999967511743,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "assert",
+          "locator": "element",
+          "description": "Assertion failed: Due Date filter not found in My Tasks",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "filter_004",
+      "test_name": "My Tasks Has Employee Location Filter",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 7.19,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": "Employee Location filter not found",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:02.920495",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.3627000009582844,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "assert",
+          "locator": "element",
+          "description": "Assertion failed: Employee Location filter not found",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "filter_005",
+      "test_name": "My Tasks Has Employee Filter",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 10.5,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:02.931108",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.996899998834124,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute filter test",
+          "passed": true,
+          "duration_ms": 7.21730000077514,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "filter_006",
+      "test_name": "Team Tasks Has Task Filter",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 14.87,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:02.946098",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.282100002048537,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute filter test",
+          "passed": true,
+          "duration_ms": 12.341099998593563,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "filter_007",
+      "test_name": "Team Tasks Has Employee Filter",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 14.09,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:02.960431",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.3249000005307607,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute filter test",
+          "passed": true,
+          "duration_ms": 11.423500000091735,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "filter_008",
+      "test_name": "Team Tasks No Location Filter",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 7.28,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:02.967824",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.430399999866495,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute filter test",
+          "passed": true,
+          "duration_ms": 4.611700001987629,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "filter_009",
+      "test_name": "Reset Filters",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 12.01,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:02.979980",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.450600000884151,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "filter_010",
+      "test_name": "Apply Filters",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 12.25,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:02.992333",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.33719999960158,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "search_001",
+      "test_name": "Search by Task Name",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 9.53,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": "Search returned no results",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:03.001954",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.5148000022454653,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "assert",
+          "locator": "element",
+          "description": "Assertion failed: Search returned no results",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "search_002",
+      "test_name": "Search Empty Result",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 11.66,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:03.013704",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.4134000013873447,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "search",
+          "locator": "People Tasks",
+          "description": "Execute search test",
+          "passed": true,
+          "duration_ms": 9.059300002263626,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "search_003",
+      "test_name": "Clear Search",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 15.13,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:03.028944",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.322599997569341,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "clear_search",
+          "locator": "People Tasks",
+          "description": "Execute search test",
+          "passed": true,
+          "duration_ms": 12.584100000822218,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "search_004",
+      "test_name": "Search Filters Results",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 2.66,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:03.031677",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.4069999999483116,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "search_with_filter",
+          "locator": "People Tasks",
+          "description": "Execute search test",
+          "passed": true,
+          "duration_ms": 0.0040000013541430235,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "create_001",
+      "test_name": "Create Task Button Dropdown",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 8.53,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:03.040356",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.31780000103754,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "click_create_task",
+          "locator": "People Tasks",
+          "description": "Execute functionality test",
+          "passed": true,
+          "duration_ms": 6.0341000025800895,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "create_002",
+      "test_name": "Dev Plan Option Visible",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 2.8,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:03.043333",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.551800000219373,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify_dev_plan_option",
+          "locator": "People Tasks",
+          "description": "Execute functionality test",
+          "passed": true,
+          "duration_ms": 0.00549999822396785,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "create_003",
+      "test_name": "General Task Option Visible",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 2.65,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:03.046124",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.4305000006279442,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify_general_task_option",
+          "locator": "People Tasks",
+          "description": "Execute functionality test",
+          "passed": true,
+          "duration_ms": 0.0034000004234258085,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "ui_001",
+      "test_name": "Column Headers Visible",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 4.77,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": "Not all headers visible. Expected: ['Task', 'Due Date', 'Assigned For', 'Actions'], Got: []",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:03.051070",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.2960000023886096,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "assert",
+          "locator": "element",
+          "description": "Assertion failed: Not all headers visible. Expected: ['Task', 'Due Date', 'Assigned For', 'Actions'], Got: []",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "ui_002",
+      "test_name": "Tab Count Badges",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 6.13,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": "My Tasks tab is not visible",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:03.057320",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.435399997921195,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "assert",
+          "locator": "element",
+          "description": "Assertion failed: My Tasks tab is not visible",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "ui_003",
+      "test_name": "Task Row Alignment",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 5.22,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:03.062702",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.395700001216028,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "ui_004",
+      "test_name": "Button Styling Consistency",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 5.26,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:03.068105",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.3399000019708183,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "ui_005",
+      "test_name": "Tab Styling Consistency",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 5.98,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:03.074213",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.5301999994553626,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "ui_006",
+      "test_name": "Responsive Layout",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 4.99,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:03.079356",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.380900001298869,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "ui_007",
+      "test_name": "Filter Panel Layout",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 10.9,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:03.090405",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.3890000011306256,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "ui_008",
+      "test_name": "Pagination Display",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 5.02,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:03.095592",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.456700000038836,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "listing_001",
+      "test_name": "Tasks Load on Page Open",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 5.16,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": "No tasks loaded",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:03.100900",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.347199999348959,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "assert",
+          "locator": "element",
+          "description": "Assertion failed: No tasks loaded",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "listing_002",
+      "test_name": "Task Data Displayed Correctly",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 6.08,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": "No tasks found",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:03.107152",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.667900000233203,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "assert",
+          "locator": "element",
+          "description": "Assertion failed: No tasks found",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "listing_003",
+      "test_name": "Action Buttons Present",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": false,
+      "status": "FAIL",
+      "duration_ms": 7.74,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": "Task listing table is not visible",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:03.115153",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.758499998890329,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "assert",
+          "locator": "element",
+          "description": "Assertion failed: Task listing table is not visible",
+          "passed": false,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "listing_004",
+      "test_name": "Pagination Works",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 5.14,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:03.120356",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 2.3985000007087365,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    },
+    {
+      "id": "listing_005",
+      "test_name": "Page Size Selector Works",
+      "suite_name": "People Tasks Screen Test Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 3.33,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": null,
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T19:51:03.123819",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "People > Tasks",
+          "description": "Navigate to People Tasks screen",
+          "passed": true,
+          "duration_ms": 3.0875000011292286,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "verify",
+          "locator": "People Tasks",
+          "description": "Execute functionality test",
+          "passed": true,
+          "duration_ms": 0.0036000019463244826,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    }
+  ],
+  "bug_reports": [],
+  "generated_at": "2026-04-07T19:51:03.140257"
+}

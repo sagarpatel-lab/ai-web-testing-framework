@@ -1,0 +1,52 @@
+{
+  "run_id": "login_verify",
+  "suite_name": "Login Verification Suite",
+  "total": 1,
+  "passed": 1,
+  "failed": 0,
+  "skipped": 0,
+  "pass_rate": 100.0,
+  "duration_ms": 9735.28,
+  "started_at": "2026-04-07T15:46:27.468361",
+  "results": [
+    {
+      "id": "login_verification",
+      "test_name": "Workpulse Login Verification",
+      "suite_name": "Login Verification Suite",
+      "passed": true,
+      "status": "PASS",
+      "duration_ms": 9735.28,
+      "page_url": "https://opssite.workpulse.com/Home/Dashboard",
+      "error": "",
+      "screenshot_path": "",
+      "healed_locators": 0,
+      "started_at": "2026-04-07T15:46:27.468337",
+      "steps": [
+        {
+          "step_number": 1,
+          "action": "navigate",
+          "locator": "https://opssite.workpulse.com/Home/Dashboard",
+          "description": "Navigate to login page",
+          "passed": true,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        },
+        {
+          "step_number": 2,
+          "action": "login",
+          "locator": "form",
+          "description": "Fill credentials and submit",
+          "passed": true,
+          "duration_ms": 0,
+          "error": "",
+          "healed_locator": "",
+          "screenshot": ""
+        }
+      ]
+    }
+  ],
+  "bug_reports": [],
+  "generated_at": "2026-04-07T15:46:28.212822"
+}
